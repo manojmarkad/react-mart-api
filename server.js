@@ -92,6 +92,9 @@ server.use(auth)
 // 4) Router comes last
 server.use(router)
 
-server.listen(4000, () => {
-  console.log("JSON server is running")
-})
+const port = process.env.PORT || 4000;
+server.listen(port, () => {
+  console.log("Server running on " + port);
+});
+
+
